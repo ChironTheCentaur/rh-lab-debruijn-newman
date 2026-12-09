@@ -1,0 +1,16 @@
+DeBruijnNewman (standalone package)
+Copyright 2026 Sky (GitHub: ChironTheCentaur)
+
+The original work in this package (DbnConverse/, DeBruijnNewman/, LaguerrePolya/, Hurwitz/ and their root files,
+check.py, AxiomAudit.lean, PlantedSorry.lean, controls/) is licensed under the Apache License, Version 2.0
+(see LICENSE).
+
+The five definitions marked as copied in DbnConverse/AtlasBridge.lean (phiTerm, phi, H, ZerosAllReal,
+deBruijnNewmanConstant) and the statement of `rodgersTaoNegativeTime` are copied verbatim from
+facebookresearch/atlas-lean (MathlibExt/NumberTheory/DeBruijnNewman.lean and
+WantedExt/NumberTheory/DeBruijnNewmanWanted.lean, commit 27f7c26a18c2d1414c6a91d2c672ee0e391276ca),
+Copyright (c) Meta Platforms, Inc. and affiliates, licensed under the Apache License, Version 2.0.
+Those files are not included; controls/atlas_fidelity.py compares the copy with them.
+
+Mathlib, PrimeNumberTheoremAnd (Hadamard factorization, digamma and Gamma bounds) and LeanCert (rational
+interval arithmetic) are fetched at build time at the pinned commits in lake-manifest.json and are not included.

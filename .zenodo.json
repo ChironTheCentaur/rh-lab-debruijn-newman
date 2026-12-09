@@ -1,0 +1,14 @@
+{
+ "title": "The de Bruijn-Newman constant in Lean 4: RH iff Lambda <= 0, Newman's conjecture Lambda >= 0",
+ "upload_type": "software",
+ "creators": [{"name": "ChironTheCentaur"}],
+ "description": "Lean 4 / Mathlib proofs, kernel-checked with only Lean's three standard axioms and no hypotheses: RH iff Lambda <= 0; Lambda <= 1/2 (de Bruijn 1950); Lambda is real and H_t has only real zeros exactly for t >= Lambda (Newman 1976); for every t < 0, H_t has a non-real zero, so Lambda >= 0 (Rodgers-Tao 2020, proved along Dobner's route); hence RH iff Lambda = 0. Includes a bridge proving facebookresearch/atlas-lean's rodgersTaoNegativeTime_wanted and Newman's threshold theorem for ATLAS's own definitions, copied verbatim. Earlier Lean proofs of Lambda >= 0 exist (see README). The Riemann hypothesis is NOT proved. Written with AI assistance (Claude, by Anthropic).",
+ "license": "Apache-2.0",
+ "keywords": ["de Bruijn-Newman constant", "Newman's conjecture", "Riemann hypothesis", "Lean 4", "Mathlib", "formal verification"],
+ "related_identifiers": [
+  {"identifier": "arXiv:1801.05914", "relation": "isSupplementTo", "scheme": "arxiv"},
+  {"identifier": "arXiv:2005.05142", "relation": "isSupplementTo", "scheme": "arxiv"},
+  {"identifier": "10.5281/zenodo.24558465", "relation": "isDerivedFrom", "scheme": "doi"}
+ ],
+ "version": "0.1.0"
+}

@@ -1,0 +1,55 @@
+cff-version: 1.2.0
+message: "If you use this package, please cite it as below. To cite a single theorem, also give its Lean name and the commit hash."
+title: "The de Bruijn-Newman constant in Lean 4: RH iff Lambda <= 0, Newman's conjecture Lambda >= 0"
+type: software
+authors:
+  - given-names: "Sky"
+    alias: "ChironTheCentaur"
+version: "0.1.0"
+license: Apache-2.0
+repository-code: "https://github.com/ChironTheCentaur/rh-lab-debruijn-newman"
+keywords:
+  - de Bruijn-Newman constant
+  - Newman's conjecture
+  - Riemann hypothesis
+  - Lean 4
+  - Mathlib
+  - formal verification
+abstract: >-
+  Lean 4 / Mathlib proofs, each checked by the Lean kernel with only the standard axioms and no hypotheses, of:
+  RH iff Lambda <= 0; Lambda <= 1/2 (de Bruijn); Lambda is a real number and H_t has only real zeros exactly for
+  t >= Lambda (Newman); H_t has a non-real zero for every t < 0, so Lambda >= 0 (Rodgers-Tao, along Dobner's
+  proof); hence RH iff Lambda = 0. Also proves facebookresearch/atlas-lean's wanted statement
+  rodgersTaoNegativeTime_wanted for ATLAS's own definitions, copied verbatim. The Riemann hypothesis is not proved.
+  Written with AI assistance (Claude, by Anthropic); see README.
+references:
+  - type: article
+    authors:
+      - family-names: "Rodgers"
+        given-names: "Brad"
+      - family-names: "Tao"
+        given-names: "Terence"
+    title: "The de Bruijn-Newman constant is non-negative"
+    journal: "Forum of Mathematics, Pi"
+    volume: 8
+    year: 2020
+    identifiers:
+      - type: other
+        value: "arXiv:1801.05914"
+  - type: article
+    authors:
+      - family-names: "Dobner"
+        given-names: "Alexander"
+    title: "A new proof of Newman's conjecture and a generalization"
+    year: 2020
+    identifiers:
+      - type: other
+        value: "arXiv:2005.05142"
+  - type: article
+    authors:
+      - family-names: "Newman"
+        given-names: "Charles M."
+    title: "Fourier transforms with only real zeros"
+    journal: "Proceedings of the American Mathematical Society"
+    volume: 61
+    year: 1976

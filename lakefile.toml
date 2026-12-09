@@ -1,0 +1,23 @@
+name = "DeBruijnNewman"
+version = "0.1.0"
+defaultTargets = ["DbnConverse"]
+
+[leanOptions]
+pp.unicode.fun = true
+relaxedAutoImplicit = false
+
+[[require]]
+name = "PrimeNumberTheoremAnd"
+git = "https://github.com/AlexKontorovich/PrimeNumberTheoremAnd"
+rev = "127b50e33f6033e2147921167a117af96d9ba4ea"
+
+[[require]]
+name = "leancert"
+git = "https://github.com/alerad/leancert.git"
+rev = "d3e7f686eb6bfdcbb987eeb931c0bab953e8f43e"
+
+# Every module of the closure is a build target (globs), not only those the root reaches.
+[[lean_lib]]
+name = "DbnConverse"
+roots = ["DbnConverse"]
+globs = ["DbnConverse", "DbnConverse", "DeBruijnNewman", "Hurwitz", "LaguerrePolya", "DbnConverse.+", "DeBruijnNewman.+", "Hurwitz.+", "LaguerrePolya.+"]
