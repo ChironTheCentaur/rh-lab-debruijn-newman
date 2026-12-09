@@ -1,6 +1,6 @@
 # The de Bruijn–Newman constant in Lean 4: RH ⇔ Λ ≤ 0, Newman's conjecture Λ ≥ 0, so RH ⇔ Λ = 0
 
-Author: Sky ([@ChironTheCentaur](https://github.com/ChironTheCentaur)). Standalone package, 2026-12.
+Author: Sky ([@ChironTheCentaur](https://github.com/ChironTheCentaur)). Standalone package, 2026-12-09.
 
 > **AI disclosure.** The Lean proofs and this package were written with AI assistance (Claude, by Anthropic), under
 > the author's direction. The results are listed only because the Lean kernel checks them here and `#print axioms`
@@ -98,7 +98,7 @@ The mathematics is de Bruijn's (1950), Newman's (1976), Rodgers–Tao's (Forum M
 | DrMurphyIsIn/newman-lambda-nonneg (Arda dbn island), Zenodo 10.5281/zenodo.23287832 | by 2026-10-19 (`dbn_newman` in DrMurphyIsIn/riemann-hypothesis-lean; archived page of that date) | not stated | yes, `dbn_newman`, Dobner's route | not stated | Λ ≤ 9/32 from OpenAI's 7/8 half-plane (DrMurphyIsIn/qrh-debruijn-newman); Λ ≤ 0.2811857 from Liu's half-plane (DrMurphyIsIn/riemann-hypothesis-lean) |
 | ChironTheCentaur/rh-lab-public (this code, as problems/dbn_converse) | v0.1.0, 2026-11-26 | yes | yes | yes | |
 | sebastiaoabreu/debruijn-newman-lean, Zenodo 10.5281/zenodo.24877802 | v1.0.0, 2026-12-05 | yes, as RH ⇔ every H_t with t > 0 real-rooted | yes, `newman_conjecture`, Dobner's route | under RH (`onlyRealZeros_H_iff`) | real-valued Λ; `deBruijnNewmanConstant_eq_zero` under RH |
-| this package | 2026-12 | yes | yes | yes | ATLAS's definitions and wanted statement, verbatim |
+| this package | 2026-12-09 | yes | yes | yes | ATLAS's definitions and wanted statement, verbatim |
 
 Read from each repository's README on 2026-12-09; we did not build those repositories. So Λ ≥ 0 in Lean is not new
 here: DrMurphyIsIn's is the earliest public one we found. What this package adds is the whole chain in one

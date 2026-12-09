@@ -3,9 +3,11 @@ message: "If you use this package, please cite it as below. To cite a single the
 title: "The de Bruijn-Newman constant in Lean 4: RH iff Lambda <= 0, Newman's conjecture Lambda >= 0"
 type: software
 authors:
-  - given-names: "Sky"
+  - given-names: "Skyler"
+    family-names: "Niedzielski"
     alias: "ChironTheCentaur"
 version: "0.1.0"
+date-released: "2026-12-09"
 license: Apache-2.0
 repository-code: "https://github.com/ChironTheCentaur/rh-lab-debruijn-newman"
 keywords:
